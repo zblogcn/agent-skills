@@ -7,9 +7,9 @@ description: 创建和修改 Z-Blog PHP 插件与主题；当用户提到 Z-Blog
 description_zh: zblogphp 主题、插件与扩展开发的统一入口。创建和修改插件与主题，覆盖 Hook 钩子、数据库与配置、API、后台页面、安全与权限，按任务路由到对应专题参考。当用户提到 Z-Blog PHP、zblogphp、zblog、zbp、zb_system、zb_users，或要求制作/修改插件、主题、模板、钩子、接口、后台功能时使用。
 description_en: Create and modify Z-BlogPHP plugins and themes — covering hooks, database & config, API, admin pages, security and permissions, routed to the matching topic reference. Use when users mention Z-BlogPHP, zblogphp, zblog, zbp, zb_system, zb_users, or ask to build/modify plugins, themes, templates, hooks, APIs or admin features.
 examples_zh:
-  - "帮我创建一个 Z-BlogPHP 用户中心插件"
-  - "开发一个民宿主题"
-  - "主题的文章页打开是空白，帮我排查"
+  - "帮我创建一个 Z-BlogPHP 用户中心插件，带前台登录注册页"
+  - "开发一个民宿预订主题，包含房源列表和详情页"
+  - "给文章内容加个 Filter 钩子，自动替换敏感词"
 examples_en:
   - "Create a Z-BlogPHP user center plugin for me"
   - "Build a guesthouse theme"

@@ -171,15 +171,11 @@ def build_include_php(app_id, app_type):
 def build_main_php(app_id, app_name):
     """基于 skeleton/main.html 生成后台管理/配置入口。
 
-    素材只有权限校验空壳；生成的文件末尾追加指向 admin-page.md 的注释，
+    素材只有权限校验空壳；文件开头已附指向 admin-page.md 的注释，
     提醒实现时参考完整范例（表单、CSRF、Config 读写），不要照抄空注释。
     """
     tpl = read_skeleton("main.html")
     body = render(tpl, appid=app_id, appname=app_name)
-    body += (
-        "\n// 注意：以上为官方骨架空壳，只有权限校验。实现配置页时参考 admin-page.md\n"
-        "// 「管理页标准骨架」：表单 + csrfToken 隐藏域 + $zbp->Config('ID') 读写 + SaveConfig。\n"
-    )
     return body
 
 
